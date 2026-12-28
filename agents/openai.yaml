@@ -1,0 +1,4 @@
+interface:
+  display_name: "产品海报 · 浅彩渐变"
+  short_description: "上传产品照，可附几句文案，自动设计浅彩渐变海报的标题、陈列与标注"
+  default_prompt: "用 $pastel-gradient-poster 根据我的产品图或主题制作一张海报。"
