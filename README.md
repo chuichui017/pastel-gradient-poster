@@ -2,16 +2,15 @@
 
 上传一张产品照，让 Agent 从商品和包装提取配色，重建浅彩渐变背景，安排标题、陈列和光影。只给一杯饮品也能开始。想做一组商品，可以把各款名称和价格一起发来，让说明紧跟对应的产品。
 
-**[下载 Skill 完整包](https://github.com/chuichui017/pastel-gradient-poster/releases/latest/download/pastel-gradient-poster.zip)**　·　[查看发布记录](https://github.com/chuichui017/pastel-gradient-poster/releases)　·　[阅读设计规则](SKILL.md)
-
 <p align="center">
-  <a href="references/pastel-dessert/fruit-trio.webp"><img src="references/pastel-dessert/fruit-trio.webp" width="23%" alt="浅黄渐变上的三款水果甜点"></a>
-  <a href="references/pastel-dessert/blue-collection.webp"><img src="references/pastel-dessert/blue-collection.webp" width="23%" alt="蓝色渐变上的系列陈列"></a>
-  <a href="references/velvet-stage/duo-menu.jpg"><img src="references/velvet-stage/duo-menu.jpg" width="23%" alt="红丝绒背景的双杯酒单"></a>
-  <a href="references/dark-spotlight/glass-rims.jpg"><img src="references/dark-spotlight/glass-rims.jpg" width="23%" alt="暗场侧光下的双杯海报"></a>
+  <a href="examples/cake-trio.jpg"><img src="examples/cake-trio.jpg" width="32%" alt="三点吃蛋糕，淡紫渐变背景上的三款小蛋糕"></a>
+  <a href="examples/jackfruit-tea.jpg"><img src="examples/jackfruit-tea.jpg" width="32%" alt="红肉菠萝蜜，奶绿色茶饮与菠萝蜜、椰子"></a>
+  <a href="examples/christmas-cakes.jpg"><img src="examples/christmas-cakes.jpg" width="32%" alt="雪夜有星光，雪地里的小屋和圣诞树蛋糕"></a>
 </p>
 
-左侧两张是浅彩渐变构图参考，右侧两张是指定深色场景的项目示例。图中的价格和时段仅作演示。[查看随包参考图及用途](references/index.md)
+**[下载 Skill 完整包](https://github.com/chuichui017/pastel-gradient-poster/releases/latest/download/pastel-gradient-poster.zip)　·　[查看发布记录](https://github.com/chuichui017/pastel-gradient-poster/releases)　·　[阅读设计规则](SKILL.md)**
+
+点击图片查看「三点吃蛋糕」「红肉菠萝蜜」和「雪夜有星光」的生成效果。海报中的价格和活动信息仅作演示。
 
 ## 安装与使用
 
@@ -38,4 +37,4 @@
 
 V1.8 在布局和出图后分别检查商品、承托、道具与标题的边界。可用 Python 3 运行[随包脚本](scripts/check_scale.py)，也可以按表计算。脚本只计算输入的坐标，占比检查需要 Agent 先观察画面并给出边界。
 
-正式生图时，Agent 会把本次产品照和提示词提交给已配置的 Seedream 服务。日常生成无需连接个人图库，随包参考图仅在明确点名时供查阅。
+正式生图时，Agent 会把本次产品照和提示词提交给已配置的 Seedream 服务。日常生成无需连接个人图库，[随包参考图](references/index.md)仅在明确点名时供查阅。
